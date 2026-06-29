@@ -1,0 +1,22 @@
+fastapi
+uvicorn
+python-dotenv
+
+langchain
+langchain-chroma
+langchain-huggingface
+langchain-openai
+
+chromadb
+pypdf
+sentence-transformers
+
+openai
+
+
+    #   pypdfloader -- its used to load the document
+    #   chunks -- Just break down into block of paragraph to analyaze the result quickly.
+    #   embeddings -- Used to convert the text into numbers for quicker way to find.
+    #   vector -- used to store the converted number type chunks.
+    #   chromadb -- its to perform the exact match to give the result for the users actions.
+    #   llm -- this is the one we implement about api and his model and giving the prompt for doing actions.
